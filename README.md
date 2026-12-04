@@ -6,13 +6,13 @@
   <a href="https://modalitydance.github.io/I2S/">
     <img src="https://img.shields.io/badge/Project-Page-6a5acd?style=for-the-badge" alt="Project Page">
   </a>
-  <a href="#citation" title="arXiv link to be added at publication">
+  <a href="https://arxiv.org/abs/2612.05100">
     <img src="https://img.shields.io/badge/Paper-b31b1b?style=for-the-badge&amp;logo=arxiv" alt="Paper">
   </a>
-  <a href="#citation" title="Hugging Face Paper link to be added at publication">
+  <a href="https://huggingface.co/papers/2612.05100">
     <img src="https://img.shields.io/badge/Hugging%20Face-Paper-fcc21b?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face Paper">
   </a>
-  <a href="https://huggingface.co/ModalityDance/I2S-Qwen3-8B-Confidence" title="Planned Hugging Face model repository">
+  <a href="https://huggingface.co/ModalityDance/I2S-Qwen3-8B-Confidence">
     <img src="https://img.shields.io/badge/Hugging%20Face-Model-fcc21b?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face Model">
   </a>
   <a href="./LICENSE">
@@ -39,6 +39,7 @@ The implementation supports **ALFWorld**, **WebShop**, and **ScienceWorld**, wit
 
 ## 🔥 News
 
+- **[2026.12]** Our [paper](https://arxiv.org/abs/2612.05100) is now available on arXiv.
 - **[2026.10]** The I2S implementation is available in this repository.
 
 ## 📑 Table of Contents
@@ -265,7 +266,10 @@ Please cite our paper as:
   title  = {From Intervention to Skill: Evolving Small--Large Language Model Collaboration},
   author = {Zhenning Shi and Ran Wei and Ning Song and Yongqi Li},
   year   = {2026},
-  url    = {https://github.com/ModalityDance/I2S}
+  eprint = {2612.05100},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CL},
+  url    = {https://arxiv.org/abs/2612.05100}
 }
 ```
 
